@@ -1,5 +1,5 @@
 # 💫 About Me:
-I'm a 2nd-year Computer Science & Engineering student at Chittagong University of Engineering & Technology (CUET)<br><br>I'm passionate about game development and building real-world applications that solve actual problems<br><br>I'm currently learning C++ and SignalR to work with .NET / C# for real-time applications<br><br>
+I'm a CSE Undergrad at Chittagong University of Engineering & Technology (CUET)<br><br>I'm passionate about game development and building real-world applications that solve actual problems<br><br>I'm currently learning C++ and SignalR to work with .NET / C# for real-time applications<br><br>
 
 
 ## 🌐 Socials:
